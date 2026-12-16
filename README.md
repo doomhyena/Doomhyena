@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Anastasia</h1>
 <h2 align="center">Software Developer and Tester</h2>
 
-<p align="center">I'm a Hungarian software developer, currently studying Computer Engineering. I enjoy building practical applications, exploring new technologies, and understanding how software interacts with the systems and networks it runs on.<br/><br/>My interests span web development, desktop applications and backend engineering. I like solving real-world problems, improving existing projects, and learning through hands-on experience.<br/><br/>I am a motivated IT professional with qualification as a Software Developmer and Tester. I have a strong interest in software engineering, IT infrastructure, and automation. I am eager to gain practical experience, develop professionally, and take on new challenges in the field of software development. I am currently open to junior software development opportunities.</p>
+<p align="center">I'm a Hungarian software developer, currently studying Computer Engineering. I enjoy building practical applications, exploring new technologies, and understanding how software interacts with the systems and networks it runs on.<br/><br/>My interests span web and game development, desktop applications and backend engineering. I like solving real-world problems, improving existing projects, and learning through hands-on experience.<br/><br/>I am a motivated IT professional with qualification as a Software Developmer and Tester. I have a strong interest in software engineering, IT infrastructure, and automation. I am eager to gain practical experience, develop professionally, and take on new challenges in the field of software development. I am currently open to junior software development opportunities.</p>
 
 ---
 
