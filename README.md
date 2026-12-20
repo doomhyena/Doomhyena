@@ -8,12 +8,6 @@
 - Based in **Budapest, Hungary**
 - Fun fact: I like trains
 
-### Featured Projects
-
-- **[Syskit](https://github.com/doomhyena/Syskit)** - My own automation scripts, utilities, and small developer tools. Written in the Go programming language
-- **[StartApp](https://github.com/doomhyena/StartApp)** - A modern trip-planning and ticket-purchasing app for Hungarian rail and local transit—everything in one place.
-- **[Peron](https://github.com/doomhyena/Peron)** - You can check the next departures for your favorite stops.
-
 ### Tech Stack
 
 <p align="center"><img src="https://skillicons.dev/icons?i=typescript" alt="typescript" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=python" alt="python" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=go" alt="go" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=cs" alt="cs" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/></p>
