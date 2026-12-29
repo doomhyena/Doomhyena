@@ -8,11 +8,11 @@
 - Based in **Budapest, Hungary**
 - Fun fact: I like trains
 
-### Tech Stack
+<h2 align="center">Tech Stack</h2>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=typescript" alt="typescript" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=python" alt="python" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=go" alt="go" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=cs" alt="cs" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/></p>
 
-### GitHub Stats
+<h2 align="center">GitHub Stats</h2>
 
 <div align="center">
 
