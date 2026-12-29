@@ -14,6 +14,8 @@
 
 ### GitHub Stats
 
-<p align="center">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=doomhyena&layout=compact&hide_border=true&theme=catppuccin_mocha" alt="Top Languages"/>
-</p>
+<div align="center">
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=doomhyena&layout=compact&hide_border=true&theme=catppuccin_mocha" alt="Top Languages"/>
+
+</div>
